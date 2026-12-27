@@ -1,10 +1,10 @@
 <?php
 
-namespace Sitroz\LaraBridge\Console;
+namespace Sitroxy\LaraBridge\Console;
 
 use Illuminate\Console\Command;
-use Sitroz\LaraBridge\LaraBridge;
-use Sitroz\LaraBridge\LaraBridgeServiceProvider;
+use Sitroxy\LaraBridge\LaraBridge;
+use Sitroxy\LaraBridge\LaraBridgeServiceProvider;
 use Symfony\Component\Console\Exception\RuntimeException;
 
 class TestCommand extends BaseCommand

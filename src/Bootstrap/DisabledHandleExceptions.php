@@ -1,6 +1,6 @@
 <?php
 
-namespace Sitroz\LaraBridge\Bootstrap;
+namespace Sitroxy\LaraBridge\Bootstrap;
 
 use ErrorException;
 use Illuminate\Contracts\Foundation\Application;
