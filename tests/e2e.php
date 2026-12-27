@@ -15,7 +15,7 @@
  * Everything happens inside the working directory. The first run downloads Laravel with Composer.
  */
 
-const PACKAGE = 'sitroz/laravel-legacy-bridge';
+const PACKAGE = 'sitroxy/laravel-legacy-bridge';
 
 $options = getopt('', ['laravel:', 'php:', 'composer:', 'work:']);
 $laravel = $options['laravel'] ?? exit("Usage: php tests/e2e.php --laravel=13 [--php=...] [--composer=...] [--work=...]\n");

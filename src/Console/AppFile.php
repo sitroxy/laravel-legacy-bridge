@@ -1,6 +1,6 @@
 <?php
 
-namespace Sitroz\LaraBridge\Console;
+namespace Sitroxy\LaraBridge\Console;
 
 /**
  * Adds LaraBridge to the content of bootstrap/app.php and takes it back out, leaving the rest untouched.
@@ -99,8 +99,8 @@ class AppFile
 
         // the block was edited: remove at least the code
         $content = preg_replace(
-            '/^[ \t]*if\s*\(\s*class_exists\(\s*\\\\?Sitroz\\\\LaraBridge\\\\LaraBridge::class\s*\)\s*\)\s*'.
-            '\{\s*\\\\?Sitroz\\\\LaraBridge\\\\LaraBridge::init\(\s*\$app\s*\);\s*\}[ \t]*(\r?\n)?/m',
+            '/^[ \t]*if\s*\(\s*class_exists\(\s*\\\\?Sitroxy\\\\LaraBridge\\\\LaraBridge::class\s*\)\s*\)\s*'.
+            '\{\s*\\\\?Sitroxy\\\\LaraBridge\\\\LaraBridge::init\(\s*\$app\s*\);\s*\}[ \t]*(\r?\n)?/m',
             '',
             $content
         );

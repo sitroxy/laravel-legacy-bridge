@@ -14,6 +14,6 @@
 |
 */
 
-if (class_exists(\Sitroz\LaraBridge\LaraBridge::class)){
-    \Sitroz\LaraBridge\LaraBridge::init($app);
+if (class_exists(\Sitroxy\LaraBridge\LaraBridge::class)){
+    \Sitroxy\LaraBridge\LaraBridge::init($app);
 }

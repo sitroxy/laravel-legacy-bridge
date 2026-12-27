@@ -1,15 +1,15 @@
 <?php
 
-namespace Sitroz\LaraBridge;
+namespace Sitroxy\LaraBridge;
 
 use Illuminate\Contracts\Http\Kernel as HttpKernel;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Bootstrap\LoadConfiguration;
-use Sitroz\LaraBridge\Bootstrap\HttpKernel as LibHttpKernel;
+use Sitroxy\LaraBridge\Bootstrap\HttpKernel as LibHttpKernel;
 
 class LaraBridge
 {
-    CONST BOUND_KEY = "sitroz/laraBridge";
+    CONST BOUND_KEY = "sitroxy/laraBridge";
 
     /**
      * @var Application

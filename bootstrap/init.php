@@ -1,6 +1,6 @@
 <?php
 
-use Sitroz\LaraBridge\LaraBridge;
+use Sitroxy\LaraBridge\LaraBridge;
 
 if (defined('LARAVEL_USED') && LARAVEL_USED) {
     return TRUE;

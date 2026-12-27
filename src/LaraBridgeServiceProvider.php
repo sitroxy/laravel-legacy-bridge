@@ -1,12 +1,12 @@
 <?php
 
-namespace Sitroz\LaraBridge;
+namespace Sitroxy\LaraBridge;
 
 use Illuminate\Foundation\Application as LaravelApplication;
 use Illuminate\Support\ServiceProvider;
-use Sitroz\LaraBridge\Console\InstallationCommand;
-use Sitroz\LaraBridge\Console\RemoveCommand;
-use Sitroz\LaraBridge\Console\TestCommand;
+use Sitroxy\LaraBridge\Console\InstallationCommand;
+use Sitroxy\LaraBridge\Console\RemoveCommand;
+use Sitroxy\LaraBridge\Console\TestCommand;
 
 class LaraBridgeServiceProvider extends ServiceProvider
 {

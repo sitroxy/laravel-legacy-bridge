@@ -56,7 +56,7 @@ function getCodeString($offsetString){
         "/* ",
         " * Package LaraBridge: auto registered provider",
         " */",
-        "Sitroz\LaraBridge\LaraBridgeServiceProvider::class,",
+        "Sitroxy\LaraBridge\LaraBridgeServiceProvider::class,",
     ];
     return "\n\n".$offsetString.implode("\n".$offsetString, $codeLines);
 }
@@ -99,7 +99,7 @@ function assertArtisanRegisteredCommand($laravelPath){
 
 #endregion
 
-// vendor/sitroz/laravel-legacy-bridge
+// vendor/sitroxy/laravel-legacy-bridge
 $laravelPath = dirname(dirname(dirname(__DIR__)));
 if (!file_exists($laravelPath.DIRECTORY_SEPARATOR.'artisan')) {
     // the package is a symlink
@@ -137,7 +137,7 @@ $configContent = file_get_contents($appConfigPath);
 
 if (strpos($configContent, 'AppServiceProvider::class') === FALSE) {
     echo 'Unable to find the list of service providers in '.$appConfigPath."\n";
-    echo 'Add this line to it: Sitroz\LaraBridge\LaraBridgeServiceProvider::class,'."\n";
+    echo 'Add this line to it: Sitroxy\LaraBridge\LaraBridgeServiceProvider::class,'."\n";
     exit(1);
 }
 

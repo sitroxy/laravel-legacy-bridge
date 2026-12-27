@@ -2,16 +2,16 @@
 
 1. Install the package via composer
    ```CLI 
-   composer require sitroz/laravel-legacy-bridge
+   composer require sitroxy/laravel-legacy-bridge
    ```
 
 2. **Laravel 5.4 only** (or if package discovery is turned off): register `LaraBridgeServiceProvider`
    ```CLI
-   php ./vendor/sitroz/laravel-legacy-bridge/register-script.php
+   php ./vendor/sitroxy/laravel-legacy-bridge/register-script.php
    ```
    or add it to your providers manually (`config/app.php`, since Laravel 11 `bootstrap/providers.php`)
    ```PHP
-   Sitroz\LaraBridge\LaraBridgeServiceProvider::class,
+   Sitroxy\LaraBridge\LaraBridgeServiceProvider::class,
    ```
 
 3. Run the artisan command to embed the code into the standard files and push other files
@@ -44,7 +44,7 @@ php artisan laraBridge:remove
 ```
 
 The command takes its code out of the files listed above, deletes `bootstrap/init.php` and `config/laraBridge.php`
-and runs `composer remove sitroz/laravel-legacy-bridge`. If you have changed one of these two files, it is kept.
+and runs `composer remove sitroxy/laravel-legacy-bridge`. If you have changed one of these two files, it is kept.
 
 - `--force`: do not ask for confirmation
 - `--keep-package`: restore the files, but do not run Composer

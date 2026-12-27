@@ -1,8 +1,8 @@
 <?php
 
-namespace Sitroz\LaraBridge\Console;
+namespace Sitroxy\LaraBridge\Console;
 
-use Sitroz\LaraBridge\LaraBridgeServiceProvider;
+use Sitroxy\LaraBridge\LaraBridgeServiceProvider;
 
 class InstallationCommand extends BaseCommand
 {
@@ -104,8 +104,8 @@ class InstallationCommand extends BaseCommand
     {
         $this->newLine();
         $this->line('To use LaraBridge the file '.base_path('bootstrap/app.php').' should contain such code before "return $app;":');
-        $this->line("if (class_exists(\Sitroz\LaraBridge\LaraBridge::class)){\n".
-            '    \Sitroz\LaraBridge\LaraBridge::init($app);'."\n".
+        $this->line("if (class_exists(\Sitroxy\LaraBridge\LaraBridge::class)){\n".
+            '    \Sitroxy\LaraBridge\LaraBridge::init($app);'."\n".
             "}");
         $this->newLine();
     }

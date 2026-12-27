@@ -1,9 +1,9 @@
 <?php
 
-namespace Sitroz\LaraBridge\Console;
+namespace Sitroxy\LaraBridge\Console;
 
 use Illuminate\Console\Command;
-use Sitroz\LaraBridge\LaraBridge;
+use Sitroxy\LaraBridge\LaraBridge;
 
 abstract class BaseCommand extends Command
 {

@@ -1,6 +1,6 @@
 <?php
 
-namespace Sitroz\LaraBridge\Console;
+namespace Sitroxy\LaraBridge\Console;
 
 use Symfony\Component\Process\Exception\ProcessFailedException;
 use Symfony\Component\Process\Process;
@@ -63,7 +63,7 @@ class RemoveCommand extends BaseCommand
             $content = AppFile::unpatch($raw);
             if ($content === NULL) {
                 $this->error(
-                    "Unable to remove '\Sitroz\LaraBridge\LaraBridge::init(\$app);' from bootstrap/app.php. " .
+                    "Unable to remove '\Sitroxy\LaraBridge\LaraBridge::init(\$app);' from bootstrap/app.php. " .
                     'Delete it manually and run the command again'
                 );
                 return FALSE;
@@ -102,10 +102,10 @@ class RemoveCommand extends BaseCommand
         $content = preg_replace([
             // exactly what register-script.php adds
             '/\n\n[ \t]*\/\*[ \t]*\n[ \t]*\* Package LaraBridge: auto registered provider[ \t]*\n[ \t]*\*\/[ \t]*\n' .
-            '[ \t]*Sitroz\\\\LaraBridge\\\\LaraBridgeServiceProvider::class,?/',
+            '[ \t]*Sitroxy\\\\LaraBridge\\\\LaraBridgeServiceProvider::class,?/',
             // a line added manually
-            '/^[ \t]*\\\\?(Sitroz\\\\LaraBridge\\\\)?LaraBridgeServiceProvider::class,?[ \t]*(\r?\n|$)/m',
-            '/^use Sitroz\\\\LaraBridge\\\\LaraBridgeServiceProvider;[ \t]*(\r?\n|$)/m',
+            '/^[ \t]*\\\\?(Sitroxy\\\\LaraBridge\\\\)?LaraBridgeServiceProvider::class,?[ \t]*(\r?\n|$)/m',
+            '/^use Sitroxy\\\\LaraBridge\\\\LaraBridgeServiceProvider;[ \t]*(\r?\n|$)/m',
         ], '', $raw);
 
         if (strpos($content, 'LaraBridgeServiceProvider::class') !== FALSE) {
@@ -174,15 +174,15 @@ class RemoveCommand extends BaseCommand
     {
         if ($this->option('keep-package') || !(
             $this->option('force') ||
-            $this->confirm("Would you like to run command 'composer remove sitroz/laravel-legacy-bridge'?")
+            $this->confirm("Would you like to run command 'composer remove sitroxy/laravel-legacy-bridge'?")
         )) {
-            $this->line("Run 'composer remove sitroz/laravel-legacy-bridge' later to complete uninstallation");
+            $this->line("Run 'composer remove sitroxy/laravel-legacy-bridge' later to complete uninstallation");
             return TRUE;
         }
 
         $this->line('Removing package using composer. Please wait');
 
-        $process = new Process(['composer', 'remove', 'sitroz/laravel-legacy-bridge']);
+        $process = new Process(['composer', 'remove', 'sitroxy/laravel-legacy-bridge']);
         $process->setWorkingDirectory(base_path());
         $process->setTimeout(null);
 

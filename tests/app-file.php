@@ -6,7 +6,7 @@
 
 require __DIR__.'/../src/Console/AppFile.php';
 
-use Sitroz\LaraBridge\Console\AppFile;
+use Sitroxy\LaraBridge\Console\AppFile;
 
 $classic = "<?php\n\n\$app = new Application(\n    realpath(__DIR__.'/../')\n);\n\n/*\n| return \$app;\n*/\n\nreturn \$app;\n";
 $configure = "<?php\n\nuse Illuminate\\Foundation\\Application;\n\nreturn Application::configure(basePath: dirname(__DIR__))\n"
@@ -55,7 +55,7 @@ $patched = preg_replace('~/\*\n\|-+\n\| Laralib.*?\*/\n~s', '', AppFile::patch($
 same('block without the comment is found', false, AppFile::isPatched(AppFile::unpatch($patched)));
 
 same('nothing to patch', null, AppFile::patch("<?php\n\necho 1;\n"));
-same('unknown code is not touched', null, AppFile::unpatch("<?php\nfoo(\\Sitroz\\LaraBridge\\LaraBridge::init(\$app));\nreturn \$app;\n"));
+same('unknown code is not touched', null, AppFile::unpatch("<?php\nfoo(\\Sitroxy\\LaraBridge\\LaraBridge::init(\$app));\nreturn \$app;\n"));
 
 echo $failed ? "FAILED: $failed\n" : "PASSED\n";
 exit($failed ? 1 : 0);

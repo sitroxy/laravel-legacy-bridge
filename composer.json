@@ -1,5 +1,5 @@
 {
-    "name": "sitroz/laravel-legacy-bridge",
+    "name": "sitroxy/laravel-legacy-bridge",
     "description": "This package allows you to use all the familiar and powerful functionality of laravel as a library for an existing project.",
     "type": "library",
     "keywords": [
@@ -13,7 +13,7 @@
         "Laravel 10",
         "error handling"
     ],
-    "homepage": "https://github.com/sitroz-oz/laravel-legacy-bridge",
+    "homepage": "https://github.com/sitroxy/laravel-legacy-bridge",
     "license": "MIT",
     "authors": [
         {
@@ -24,12 +24,12 @@
     "minimum-stability": "stable",
     "autoload": {
         "psr-4": {
-            "Sitroz\\LaraBridge\\": "src/"
+            "Sitroxy\\LaraBridge\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Sitroz\\LaraBridge\\Tests\\": "tests/"
+            "Sitroxy\\LaraBridge\\Tests\\": "tests/"
         }
     },
     "require": {
@@ -39,7 +39,7 @@
     "extra": {
         "laravel": {
             "providers": [
-                "Sitroz\\LaraBridge\\LaraBridgeServiceProvider"
+                "Sitroxy\\LaraBridge\\LaraBridgeServiceProvider"
             ]
         }
     },
